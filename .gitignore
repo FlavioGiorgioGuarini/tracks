@@ -4,3 +4,11 @@ preview/
 .DS_Store
 .env*
 *.log
+/src/
+/public/
+/tools/
+/approved.json
+/index.html
+/package*.json
+/tsconfig.json
+/vite.config.ts
